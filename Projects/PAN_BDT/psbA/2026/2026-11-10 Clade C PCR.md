@@ -1,3 +1,4 @@
+Note: cleaned gel results are not lining up and cannot 100% figure out what went wrong so will be redoing 
 
 | x   | Colony | Tubelabel_species           | Health_Status | Raw_ng_ul |
 | --- | ------ | --------------------------- | ------------- | --------- |

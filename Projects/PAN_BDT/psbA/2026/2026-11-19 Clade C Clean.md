@@ -1,6 +1,9 @@
 Clean up of successful samples from [2026-11-10 Clade C PCR](2026-11-10%20Clade%20C%20PCR.md)
 
-NOTE: accidentally swapped clade c and uni samples- so I cleaned the clade c pcr samples for the uni tube numbers I wanted. I can still use the some samples for sequencing & will clean remaining tube numbers that I missed later on 11/24/2026
+NOTE: accidentally swapped clade c and uni samples- so I cleaned the clade c pcr samples for the uni tube numbers I wanted. I can still use the some samples for sequencing & will clean remaining tube numbers that I missed later
+
+I actually realized I used the original clade C pcr tubes for samples 1-8, so at least those samples I could not of swapped them between PCR and bead clean up and still the gel results are swapped- just going to redo the PCR since I may of swapped primers or tubes or something - 11/24/2026
+
 # Samples I originally wanted to do
 
 | x   | Colony | Tubelabel_species           | Health_Status | Raw_ng_ul |
@@ -71,7 +74,6 @@ NOTE: accidentally swapped clade c and uni samples- so I cleaned the clade c pcr
 | 28  | 3_76   | 072024_PAN_BDT_T3_726_CNAT  | Healthy       | 2.26      |
 | 29  | 3_80   | 072024_PAN_BDT_T3_733_CNAT  | Healthy       | 26.2      |
 | 31  | 2_43   | 072024_PAN_BDT_T2_662_ORBI  | Healthy       | 75.4      |
-
 
 # 11/23/2026 Gel 
 reminder: accidentally did uni tube numbers not clade c 
