@@ -45,16 +45,16 @@ redo of [2026-11-03 Universal PCR](2026-11-03%20Universal%20PCR.md)
 copy and paste calculation table here: 
 
 | Reagent         | Amount per 1 rxn (uL) | MasterMix Amount (uL) + 10% |
-| --------------- | --------------------- | --------------------------- |
-| Buffer          | 2.5                   | 2.75                        |
-| dNTP (10mM)     | 0.5                   | 0.55                        |
-| F Primer (10uM) | 1                     | 1.1                         |
-| R Primer (10uM) | 1                     | 1.1                         |
-| DNA             | 2                     | 2.2                         |
-| Polymerase      | 0.125                 | 0.1375                      |
-| Water           | 17.75                 | 19.525                      |
-| Albumin         | 0.125                 | 0.1375                      |
-| Total           | 25                    | 27.5                        |
+|-----------------|-----------------------|-----------------------------|
+| Buffer          | 2.5                   | 88                          |
+| dNTP (10mM)     | 0.5                   | 17.6                        |
+| F Primer (10uM) | 1                     | 35.2                        |
+| R Primer (10uM) | 1                     | 35.2                        |
+| DNA             | 1                     | 35.2                        |
+| Polymerase      | 0.125                 | 4.4                         |
+| Water           | 18.75                 | 660                         |
+| Albumin         | 0.125                 | 4.4                         |
+| Total           | 25                    | 880                         |
 
 1. Add Buffer, dNTP, and Primers vortex to Eppendorf tube. Vortex Briefly  
 	*(DO NOT vortex polymerase or albumin)*
