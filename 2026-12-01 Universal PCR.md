@@ -34,6 +34,8 @@ redo of [2026-11-03 Universal PCR](2026-11-03%20Universal%20PCR.md)
 | 30       | 3_81   | 072024_PAN_BDT_T3_701_SSID  | Healthy       | 32        |
 | 31       | 1_7    | 072024_PAN_BDT_T1_559_SSID  | CLP           | 25.2      |
 | 32       | -      | Negative                    | -             | -         |
+# 12/3/2026 Gel Image 
+![](2026_12_03_Gel.png)
 # Protocol
 ## I. PCR 
 ### PCR Preparation 
