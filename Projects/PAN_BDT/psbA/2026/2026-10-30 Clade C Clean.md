@@ -24,7 +24,7 @@ S = [2026-10-06 Universal SSID](2026-10-06%20Universal%20SSID.md)
 M = [2026-10-01 Clade C MCAV](2026-10-01%20Clade%20C%20MCAV.md)
 
 # 10/30/2026 Gel image 
-![](2026_10_30_Gel.png)
+![](2026%20Gel%20Images/2026_10_30_Gel.png)
 
 Note: accidentally started loading wrong samples
 TP loaded cleaned samples & bottom ladders 

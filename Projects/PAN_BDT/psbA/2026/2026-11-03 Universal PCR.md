@@ -40,10 +40,10 @@ Note: DNA in negative
 | 32       | -      | Negative                    | -             |           |
 
 # 11/5/2026 Gel 
-![](2026_11_05_Gel_Uni.png)
+![](2026%20Gel%20Images/2026_11_05_Gel_Uni.png)
 
 strong band in negative - rerunning to test if I just but a sample in the wrong well 
-![](2026_11_10_Gel_negs.png)
+![](2026%20Gel%20Images/2026_11_10_Gel_negs.png)
 future universal pcr doesn't have band in negative (didn't notice band in neg in this pcr until after continuing to do more samples) thinking I will just redo pcr to be safe 
 # Protocol
 

@@ -10,7 +10,7 @@ sample 1C was real hard to remove elution at end without bead and dropped tube- 
 	measured with pipette about 14 uL left before making gel
 
 # 7/9/2026 Gel image 
-![](2026_07_09_Gel.png)
+![](2026%20Gel%20Images/2026_07_09_Gel.png)
 ## brain storming what could be going on 
 ### tips from online 
 - for 15-30 uL of beads one person only does 30 seconds of drying time 

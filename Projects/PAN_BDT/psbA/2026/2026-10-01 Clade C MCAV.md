@@ -15,7 +15,7 @@ Clade C PCR on remaining MCAV samples from subset 1
 | 11           | 102023_PAN_BDT_T3_299_MCAV | CLP           | 52.2      |
 | 12           | Negative                   |               |           |
 # 10/5/2026 Gel Image 
-![](2026_10_05_Gel_C.png)
+![](2026%20Gel%20Images/2026_10_05_Gel_C.png)
 # Protocol 
 *adapted from NEB's Hot Start _Taq_DNA Polymerase (M0495) https://www.neb.com/en-us/protocols/2012/10/04/pcr-using-hot-start-taq-dna-polymerase-m0495
 

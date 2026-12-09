@@ -18,7 +18,7 @@ G: 61.5°C -- Sample 3, 4
 H: 61°C
 
 # 7/13/2026 Gel Image
-![](2026_07_13_Gel_2.png)
+![](2026%20Gel%20Images/2026_07_13_Gel_2.png)
 
 Note: talked to Sarah and she said that the tiny bit of primer dimer doesn't matter as long as the majority of it washes away; should stick to 0.6x concentration for the future but can send these out for sequencing 
 

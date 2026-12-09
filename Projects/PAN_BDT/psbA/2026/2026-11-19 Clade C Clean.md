@@ -77,7 +77,7 @@ I actually realized I used the original clade C pcr tubes for samples 1-8, so at
 
 # 11/23/2026 Gel 
 reminder: accidentally did uni tube numbers not clade c 
-![](2026_11_20_Gel_TP.png)
+![](2026%20Gel%20Images/2026_11_20_Gel_TP.png)
 # Protocol
 ## III. Purification with ampure beads
 https://www.beckman.com/reagents/genomic/cleanup-and-size-selection/pcr/bead-ratio

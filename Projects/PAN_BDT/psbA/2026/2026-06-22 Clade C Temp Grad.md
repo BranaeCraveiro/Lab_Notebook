@@ -4,7 +4,7 @@
 | Top        | 072024    | 1_11   | 072024_PAN_BDT_T1_1026_MCAV | Healthy       | 4_17_2026 | 25.8      | UML_PENGUIN_B2               | CLP       |
 | Bottom     | 072024    | 1_17   | 072024_PAN_BDT_T1_1020_MCAV | Healthy       | 4_17_2026 | 19.1      | UML_PENGUIN_B2               | Healthy   |
 # 6/22/2026 Gel Image 
-![](2026_06_22_Gel.png)
+![](2026%20Gel%20Images/2026_06_22_Gel.png)
 note: last time NEB calculator was also too high 
 
 ## Next Steps

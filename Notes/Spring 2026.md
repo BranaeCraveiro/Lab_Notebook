@@ -24,11 +24,6 @@ This week, (check all that apply):
 - [x]  I struggled with a problem, but solved it
 - [ ]  I ran into an issue I could not solve on my own.
 
-# Goldwater Survey Info 
-Are you considering applying for the Gulf Coast Undergraduate Research Symposium (GCURS)? This in-person symposium at Rice University features the largest gathering of Goldwater Scholars in the Nation. The dates of the GCURS conference are October 16-18, 2026. Additional information can be found at https://gcurs.rice.edu/get-updates.
-
-Under Webinar Archives on the Goldwater Foundation's website (https://goldwaterscholarship.gov/webinar-2018-2020/) and on the Goldwater Scholar Community web page (https://goldwatercommunity.org/), there are webinars on a variety of topics: navigating the graduate school application and decision process, domestic and international graduate school awards, career and research opportunities, joining the Goldwater Scholar Community, and more. Were you aware of these resources? _(If you were not aware of these resources, please be certain to check them out!)
-
 # 5/1/2026 w/ Sarah & Caroline  
 trimmed more aggressively and only got one of the 2 that couldn't merge to work 
 - can back as durusdinium

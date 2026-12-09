@@ -2,7 +2,7 @@ bead cleanup of temp B from [2026-06-23 Clade C Temp Grad pt 2](2026-06-23%20Cla
 
 *Note: sample 1B had 17 uL and 2B had 20 uL so did bead ratios accordingly*
 # 6/26/2026 gel image
-![](2026_06_26_Gel.png)
+![](../../ITS2/gel%20images/2026_06_26_Gel.png)
 note: need to retry bead cleanup since there is still primer dimer 
 # Protocol 
 ## **VI. Purification with ampure beads**

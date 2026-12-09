@@ -21,7 +21,7 @@ Note: Eluted to 20 uL
 Note: keeping numbers the same as original PCR; samples 5 & 7 did not have a band 
 
 # 10/6/2026 Gel Image 
-![](2026_10_06_Gel.png)
+![](2026%20Gel%20Images/2026_10_06_Gel.png)
 
 # 10/8/2026 Sequencing Prep 
 

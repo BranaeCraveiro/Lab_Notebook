@@ -35,7 +35,7 @@ Note: cleaned gel results are not lining up and cannot 100% figure out what went
 | 31       | 3_81   | 102023_PAN_BDT_T3_288_SSID  | CLB           | 82        |
 | 32       | -      | Negative                    | -             | -         |
 # 11/10/2026 gel image 
-![](2026_11_10_Gel_uni.png)
+![](2026%20Gel%20Images/2026_11_10_Gel_uni.png)
 note: Anthony took photo for me - he has a different phone than me so I think that is what happened to image quality 
 
 # Protocol

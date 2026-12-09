@@ -1,10 +1,10 @@
 doing two groups of 24 one after another just to make sure beads don't dry out
 # 6/26/2026 Cleaned Gel Image
-![](2026_06_26_Gel.png)
+![](gel%20images/2026_06_26_Gel.png)
 
 
 ### 6/24/2026 Indexed Samples (for comparison)
-![](2026_06_24_Gel_Indexed.png)
+![](gel%20images/2026_06_24_Gel_Indexed.png)
 
 # Protocol 
 ## **VI. Purification with ampure beads**

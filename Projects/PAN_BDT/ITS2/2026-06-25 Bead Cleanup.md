@@ -2,12 +2,12 @@ since I have never done more than 16 samples at once I am going to do two batche
 # 6/25/2026 Cleaned Gel Image
 NOTE: sample 11 had 15 uL extra in the indexed tube- I only took 25 uL but forgot to mix it (I did take from the bottom though)
 - Instead of running sample 10 in the gel I ran sample 11 
-![](2026_06_25_Gel_Cleaned.png)
+![](gel%20images/2026_06_25_Gel_Cleaned.png)
 note: I think some of the beads may of dried
 - I think I will split up the next 48 into two batches of 24 for my own sanity 
 19 band is missing but if you look at the indexing gel 19 is really faint 
 ### 6/24/2026 Indexed Samples 
-![](2026_06_24_Gel_Indexed.png)just ran gel for Caroline)
+![](gel%20images/2026_06_24_Gel_Indexed.png)just ran gel for Caroline)
 
 # Protocol 
 ## **VI. Purification with ampure beads**

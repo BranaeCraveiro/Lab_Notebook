@@ -18,7 +18,7 @@ G: 61.5°C -- Sample 3, 4
 H: 61°C
 # 7/9/2026 Gel Image 
 
-![](2026_07_13_Gel_1.png)
+![](2026%20Gel%20Images/2026_07_13_Gel_1.png)
 Note: the only thing I can think of at this point is that my ratio is not stringent enough- will try upping it to 0.5x 
 # Protocol 
 ## III. Purification with ampure beads

@@ -42,7 +42,7 @@ Samples:
 | 94           | 2_55   | 92022_PAN_BDT_T2_15_SSID    | Healthy       | 6_09_2026 | 5.26      | Healthy          | 2          |
 | 95           | 2_59   | 92022_PAN_BDT_T2_23_SSID    | Healthy       | 6_09_2026 | 11.9      | Healthy          | 2          |
 # Gel Image 7/29/2026 
-![](2026_07_29_Gel.png)
+![](2026%20Gel%20Images/2026_07_29_Gel.png)
 
 # Sequencing prep
 only sequencing the ones with one clear band 

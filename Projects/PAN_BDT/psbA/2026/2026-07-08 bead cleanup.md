@@ -23,7 +23,7 @@ temp D (E on tube) = 62.5 °C
 
 note: going to sequence both 66 and 62.5 for CNAT to see if quality is worse with band; 66 is too faint for ORBI
 # 07/08/2026 gel image
-![](2026_07_08_Gel.png)
+![](2026%20Gel%20Images/2026_07_08_Gel.png)
 # Protocol 
 ## **VI. Purification with ampure beads**
 obtain, label, and cross-link new strip tubes start with the manufacturer protocol using 1.8X-0.8X bead ratio and 10uL-25uL PCR product

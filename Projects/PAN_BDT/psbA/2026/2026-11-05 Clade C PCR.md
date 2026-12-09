@@ -40,12 +40,12 @@ Note: DNA in negative
 | 32  | -      | Negative                    | -             | -         |
 
 # 11/05/2026 Gel 
-![](2026_11_05_Gel_C.png)
+![](2026%20Gel%20Images/2026_11_05_Gel_C.png)
 
 AG = Anthony's samples he wanted to double check 
 
 band in negative- rerunning to double check 
-![](2026_11_10_Gel_negs.png)
+![](2026%20Gel%20Images/2026_11_10_Gel_negs.png)
 future universal pcr doesn't have band in negative (didn't notice band in neg in this pcr until after continuing to do more samples) thinking I will just redo pcr to be safe 
 # Protocol
 

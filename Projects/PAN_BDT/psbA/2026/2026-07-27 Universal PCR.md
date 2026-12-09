@@ -42,7 +42,7 @@ note: accidentally did 12 and 12 instead of 13 & 11 so the negative of the first
 | 24      | -      | Negative                    | -             | -         | -           | -          |
 
 # Gel Image 7/28/2026 
-![](2026_07_28_Gel.png)
+![](2026%20Gel%20Images/2026_07_28_Gel.png)
 # Protocol 
 ## I. PCR 
 ### PCR Preparation 

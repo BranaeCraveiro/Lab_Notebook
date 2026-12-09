@@ -99,9 +99,9 @@
 Note: felt like I may of added 669/667 to one well- redo both? may of made a mistake counting between tube 69-63- maybe redo all the ones inside just in case? or maybe I just got inside my head. 
 
 # 7/17/2026 Gel image
-![](2026_07_17_Gel_1.png)
-![](2026_07_17_Gel_2.png)
-![](2026_07_17_Gel_3.png)
+![](2026%20Gel%20Images/2026_07_17_Gel_1.png)
+![](2026%20Gel%20Images/2026_07_17_Gel_2.png)
+![](2026%20Gel%20Images/2026_07_17_Gel_3.png)
 Notes: 
 - never do more than 16 PCR at once my primers are too finicky for large scale work 
 - group by species 

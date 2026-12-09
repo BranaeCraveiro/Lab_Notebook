@@ -5,7 +5,7 @@
 experimental setup notes: The L tubes is from the first round of bead clean up where I attempted to pull all the >1300 bp fragments. The <1300 bands should be in the S tubes. I also tried three rounds of washing instead of just 2
 
 # 4/15/2026 Gel 
-![](2026_04_15_Gel.png)
+![](2026%20Gel%20Images/2026_04_15_Gel.png)
 
 # Sending out Samples for Sequencing 
 

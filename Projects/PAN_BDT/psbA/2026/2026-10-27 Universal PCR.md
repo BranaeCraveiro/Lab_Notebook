@@ -38,7 +38,7 @@ note: accidentally added double master mix to sample 3
 # 10/29/26 Gel 
 
 
-![](2026_10_29_Gel.png)
+![](2026%20Gel%20Images/2026_10_29_Gel.png)
 # Protocol
 
 ## PCR Preparation 

@@ -37,7 +37,7 @@ Note: cleaned gel results are not lining up and cannot 100% figure out what went
 
 # 11/10/2026 gel image 
 
-![](2026_11_10_Gel_C.png)
+![](2026%20Gel%20Images/2026_11_10_Gel_C.png)
 # Protocol
 
 ## PCR Preparation 

@@ -22,7 +22,7 @@ temp D (E on Caroline's tube) = 62.5 °C
 
 note: going to sequence both 66 and 62.5 for CNAT to see if quality is worse with band; 66 is too faint for ORBI
 # 07/07/2026 gel image
-![](2026_07_07_Gel.png)
+![](../../ITS2/gel%20images/2026_07_07_Gel.png)
 note: I think when I loaded this gel sample T1_11 (Well 2) only got 0.5 uL of sample (I was having trouble with the pipette then switched to a different one) hence why the band is so light
 
 talked to Caroline she thinks that the bead cleanup didn't work because the ethanol was old need to make a fresh one each time 

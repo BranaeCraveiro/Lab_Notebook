@@ -5,7 +5,7 @@
 experimental setup notes: Tried to seperate top bands and bottom bands from [2026-03-23 PCR (diluted samples)](2026-03-23%20PCR%20(diluted%20samples).md) to sequence each on individually. The L tubes  is from the first round of bead clean up where I attempted to pull all the >1300 bp fragments. The <1300 bands should be in the S tubes.
 # 4/14/2026 
 
-![](2026_04_14_Gel.png)
+![](2026%20Gel%20Images/2026_04_14_Gel.png)
 
 *Notes: I did the ratio math for 24 ul of PCR sample, however when I was doing the bead clean up I pipetted up less than 20 uL and decided to continue doing the bead extraction anyway instead of stopping and redoing my math... will redo bead cleanup double checking my math from now on 
 
