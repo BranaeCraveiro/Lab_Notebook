@@ -1,4 +1,4 @@
-bead clean of [2026-12-01 Universal PCR](2026-12-01%20Universal%20PCR.md) 
+bead clean of [2026-12-01 Universal PCR](Projects/PAN_BDT/psbA/2026/2026-12-01%20Universal%20PCR.md) 
 
 | PCR_Tube | Colony | Tubelabel_species           | Health_Status | Raw_ng_ul |
 | -------- | ------ | --------------------------- | ------------- | --------- |
