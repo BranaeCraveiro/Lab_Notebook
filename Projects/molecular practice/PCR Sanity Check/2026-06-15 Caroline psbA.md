@@ -1,17 +1,17 @@
 Caroline did ITS2 & psbA on my samples so we could compare- I ran the gel for her
 
-top = ITS2 (same samples as [[2026-06-12 Testing Caroline's ITS2 Primers]])
+top = ITS2 (same samples as [2026-06-12 Testing Caroline's ITS2 Primers](2026-06-12%20Testing%20Caroline's%20ITS2%20Primers.md))
 bottom = psbA using samples I was successful at amplifying 
 ## 6/15/2025 Gel
 
-![[2026_06_15_Gel.png]]
+![2026_06_15_Gel](gel%20images/2026_06_15_Gel.png)
 *Notes: Caroline think I should rerun the psbA gel in a 1% gel and increase DNA load in each well to 2 uL instead of 1 uL* 
 
 ## *6/16/2026 Gel Image* 
-*![[2026_06_16_Gel.png]]*
+*![2026_06_16_Gel](gel%20images/2026_06_16_Gel.png)*
 *Notes: I think this looks better and will try this again for future psbA gels*
 ## my previous psbA results for comparison
-![[2026_06_16_psbA_Comparison.png]]
+![2026_06_16_psbA_Comparison](gel%20images/2026_06_16_psbA_Comparison.png)
 # From Caroline's Lab Notebook 
 ## ITS2
 Copied from: https://github.com/cdesouza02/Lab-Notebook/blob/main/Coral-Lab-Notebook/PAN_BDT/06.15.2026%20ITS2.md 

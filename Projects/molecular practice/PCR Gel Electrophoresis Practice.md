@@ -8,7 +8,7 @@ Box: *PCR index 3/12 1-96* ("BRC Practice Samples")
 | Well 1                       | Well 2 | Well 3 | Well 4 | Well 5    | Well 6                      |
 | ---------------------------- | ------ | ------ | ------ | --------- | --------------------------- |
 | 100 bp Ladder (1:5 Dilution) | 4      | 5      | 6      | 96 (Neg.) | Undiluted 100 bp DNA Ladder |
-![[April28_2025_Gel 1.png|400]]
+![400](Practice%20Gel%20Images/April28_2025_Gel%201.png)
 
 ## 4/14/25 
 Box: *PCR index 3/12 1-96* ("BRC Practice Samples")
@@ -23,7 +23,7 @@ Box: *PCR index 3/12 1-96* ("BRC Practice Samples")
 | ---------------------------- | ----------- | ---------- | ----------- | ---------- | --------------------------- |
 | 100 bp Ladder (1:5 Dilution) | 1           | 2          | 3           | 96 (Neg.)  | Undiluted 100 bp DNA Ladder |
 
-![[April14_2025 Gels.png]]
+![April14_2025 Gels](Practice%20Gel%20Images/April14_2025%20Gels.png)
 ## 4/7/2025
 Box: *PCR index 3/12 1-96* ("BRC Practice Samples")
 
@@ -36,6 +36,6 @@ Box: *PCR index 3/12 1-96* ("BRC Practice Samples")
 | 100 bp Ladder (1:5 Dilution) | 1      | 2      | 3      | 96 (Neg.) | Undiluted 100 bp DNA Ladder |
 
 
-![[April7_2025_Gel.png|400]]
+![400](Practice%20Gel%20Images/April7_2025_Gel.png)
 
 

@@ -3,18 +3,18 @@
  Started April 2024
 ## Table of Contents 
 
-[[Priorities]]
+[Priorities](Priorities.md)
 Running list of tasks/priorities
 - started May 2026 
 - 
-[[Daily Notes]]
+[Daily Notes](Daily%20Notes.md)
 Daily to do list/goals
 - started May 2026 
 ### Notes    
 detailed meeting notes with mentor separated by semester 
-	[[Summer 2025]]
-	[[Fall 2025]]
-	[[Spring 2026]]
+	[Summer 2025](Notes/Summer%202025.md)
+	[Fall 2025](Notes/Fall%202025.md)
+	[Spring 2026](Notes/Spring%202026.md)
 Miscellaneous notes & lab tasks
 - colony photo labeling & coral sample inventory notes
 - ITS2 & psbA PCR Troubleshooting Flow Chart 
