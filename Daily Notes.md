@@ -1,3 +1,25 @@
+# 12/11/2026
+- clade C pcr 
+- clade C gels 
+- 
+
+# 12/10/2026 
+- send out samples for sequencing 
+- clade c pcr 
+- message Ria about work over winter break
+## To do 
+- [x] Email Irma for room access for Tithi 
+- [x] share mentor forms & lab safety forms with Tithi 
+- [x] Label 12/3 bead clean up gel & upload to lab notebook 
+- [x] prep 12/3 uni clean samples for sequencing 
+	- [x] update seq metadata & psbA sample tracker
+	- [x] update lab notebook with seq barcodes
+- [x] Clade C PCR 
+	- [x] update psbA sample tracker 
+- [x] message Ria about work winter break 
+- [ ] PCR prep for tmrw 
+- [ ] look into pq seq files 
+	- [ ] create bad seq folder 
 # 11/4/2026 
 - send out universal sequences 
 - universal PCR gel 
