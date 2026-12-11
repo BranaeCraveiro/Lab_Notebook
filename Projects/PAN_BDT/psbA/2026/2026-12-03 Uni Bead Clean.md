@@ -28,7 +28,7 @@ bead clean of [2026-12-01 Universal PCR](Projects/PAN_BDT/psbA/2026/2026-12-01%2
 | 30       | 3_81   | 072024_PAN_BDT_T3_701_SSID  | Healthy       | 32        |
 
 # 12/3 Gel Image
-![](Projects/PAN_BDT/psbA/2026/2026_12_10_Gel.png)
+![](2026%20Gel%20Images/2026_12_10_Gel%201.png)
 
 # Sequencing Prep
 

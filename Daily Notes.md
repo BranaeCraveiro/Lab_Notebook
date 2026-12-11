@@ -1,8 +1,6 @@
 # 12/11/2026
 - clade C pcr 
 - clade C gels 
-- 
-
 # 12/10/2026 
 - send out samples for sequencing 
 - clade c pcr 
@@ -17,9 +15,9 @@
 - [x] Clade C PCR 
 	- [x] update psbA sample tracker 
 - [x] message Ria about work winter break 
-- [ ] PCR prep for tmrw 
-- [ ] look into pq seq files 
-	- [ ] create bad seq folder 
+- [x] PCR prep for tmrw 
+- [x] look into pq seq files 
+	- [x] create bad seq folder 
 # 11/4/2026 
 - send out universal sequences 
 - universal PCR gel 
