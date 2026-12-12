@@ -35,9 +35,14 @@ redo of [2026-11-10 Clade C PCR](Projects/PAN_BDT/psbA/2026/2026-11-10%20Clade%2
 | 31       | 2_43   | 072024_PAN_BDT_T2_662_ORBI  | Healthy       | 75.4      |
 | 32       | -      | Negative                    | -             | -         |
 # 12/11/2026 gel image 
+![](../../../../2026_12_11_Gel.png)
 
+Notes: no contamination in [2026-12-10 Clade C PCR](2026-12-10%20Clade%20C%20PCR.md) but there is a band in this PCRs negative? 
+	Possible explanation: I remember that either 31 or 32 opened since it was not closed securely as I was pipetting in the neighboring sample, maybe that was when the contamination happened
+1. going to rerun both negatives from 12/10 & 12/11 to make sure, maybe will do triplicates of each; image below 
+2. triplicate negative PCR since this is the second time it has happened in a month. 
+	- just ran out of my old primer aliquot so I will be using new primers
 
-Notes: no contamination in [2026-12-10 Clade C PCR](2026-12-10%20Clade%20C%20PCR.md) but there is a band in this PCRs negative? I am going to rerun both negatives from 12/10 & 12/11 to make sure, maybe will do triplicates of each 
 # 12/14/2026 Negative Check 
 
 

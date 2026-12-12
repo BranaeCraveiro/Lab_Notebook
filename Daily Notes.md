@@ -1,6 +1,14 @@
 # 12/11/2026
 - clade C pcr 
 - clade C gels 
+- plan out Labwork for Monday 
+## To Do 
+- [x] Clade C PCR 
+- [x] Clade C gel 
+	- [x] Run gel with Tithi 
+	- [ ] label & upload to lab notebook 
+	- [ ] figure out plan of attack for band in neg 12/11 pcr 
+- [ ] download & relabel poor quality sequences & put them in separate folder (was just deleting them before but talked to SGW and suggest create pq folder)
 # 12/10/2026 
 - send out samples for sequencing 
 - clade c pcr 
