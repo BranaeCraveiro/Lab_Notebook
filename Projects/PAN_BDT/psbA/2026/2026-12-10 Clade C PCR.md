@@ -1,6 +1,5 @@
 redo of [2026-11-05 Clade C PCR](Projects/PAN_BDT/psbA/2026/2026-11-05%20Clade%20C%20PCR.md)
 
-
 | PCR_tube | Colony | Tubelabel_species           | Health_Status | Raw_ng_ul |
 | -------- | ------ | --------------------------- | ------------- | --------- |
 | 1        | 3_29   | 072024_PAN_BDT_T3_683_OFAV  | Healthy       | 63.6      |

@@ -37,6 +37,9 @@ redo of [2026-11-10 Clade C PCR](Projects/PAN_BDT/psbA/2026/2026-11-10%20Clade%2
 # 12/11/2026 gel image 
 
 
+Notes: no contamination in [2026-12-10 Clade C PCR](2026-12-10%20Clade%20C%20PCR.md) but there is a band in this PCRs negative? I am going to rerun both negatives from 12/10 & 12/11 to make sure, maybe will do triplicates of each 
+# 12/14/2026 Negative Check 
+
 
 # Protocol
 ## I. PCR 
