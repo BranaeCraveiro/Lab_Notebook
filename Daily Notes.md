@@ -1,13 +1,31 @@
+# 12/14/2026 
+- clade c gel & neg gel from last week 
+- clade c neg PCR 
+- work on BLAST code 
+## To do 
+- [ ] Rerun clade C 12/10 pcr gel 
+	- [ ] annotate upload to lab notebook
+	- [ ] upload results to sample tracker
+- [ ] Run negatives of 12/10 & 12/11 PCR 
+	- [ ] annotate upload to lab notebook
+- [ ] PCR Clade C reagents check (3 negatives)
+	- [ ] annotate upload to lab notebook
+- [ ] send Sarah meeting notes
+- [ ] begin working on BLAST code 
+	- [ ] get unity passkey
+	- [ ] download R 
+	- [ ] connect to Jupiter notebook 
+
 # 12/11/2026
 - clade C pcr 
 - clade C gels 
 - plan out Labwork for Monday 
-## To Do 
+## To do 
 - [x] Clade C PCR 
 - [x] Clade C gel 
 	- [x] Run gel with Tithi 
-	- [ ] label & upload to lab notebook 
-	- [ ] figure out plan of attack for band in neg 12/11 pcr 
+	- [x] label & upload to lab notebook 
+	- [x] figure out plan of attack for band in neg 12/11 pcr 
 - [ ] download & relabel poor quality sequences & put them in separate folder (was just deleting them before but talked to SGW and suggest create pq folder)
 # 12/10/2026 
 - send out samples for sequencing 
