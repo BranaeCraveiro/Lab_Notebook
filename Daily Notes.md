@@ -1,21 +1,33 @@
 
-# 12/14/2026 
+# 12/15/2026 
 - clade c gel & neg gel from last week 
 - clade c neg PCR 
-- work on BLAST code 
+- continue working on BLAST Code
 ## To do 
+- [ ] Meeting with Sarah 
+	- [ ] merge updated notes 
+	- [ ] update priorities 
+- [ ] Run negatives of 12/10 & 12/11 PCR 
+	- [ ] annotate upload to lab notebook
 - [ ] Rerun clade C 12/10 pcr gel 
 	- [ ] annotate upload to lab notebook
 	- [ ] upload results to sample tracker
-- [ ] Run negatives of 12/10 & 12/11 PCR 
-	- [ ] annotate upload to lab notebook
 - [ ] PCR Clade C reagents check (3 negatives)
 	- [ ] annotate upload to lab notebook
-- [ ] send Sarah meeting notes
+
+# 12/14/2026 
+- send SGW meeting notes 
+- Figure out unity & work on BLAST code 
+- organize new seqs 
+## To do 
+- [ ] send Sarah meeting prep notes 
+	- [ ] merge old notes 
+- [ ] figure out UNITY 
 - [ ] begin working on BLAST code 
-	- [ ] get unity passkey
-	- [ ] download R 
-	- [ ] connect to Jupiter notebook 
+- [ ] organize new sequences 
+	- [ ] Blast November seq
+	- [ ] update seq metadata tracker with 12/10 samples scores 
+	- [ ] begin cleaning 12/10 seqs 
 
 # 12/11/2026
 - clade C pcr 
