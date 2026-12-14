@@ -23,6 +23,9 @@
 - [ ] send Sarah meeting prep notes 
 	- [ ] merge old notes 
 - [ ] figure out UNITY 
+	- [x] get SSH to work
+	- [ ] connect to VS code 
+	- [ ] 
 - [ ] begin working on BLAST code 
 - [ ] organize new sequences 
 	- [ ] Blast November seq
