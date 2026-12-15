@@ -1,4 +1,5 @@
-
+getting start 
+software management 
 # 12/15/2026 
 - clade c gel & neg gel from last week 
 - clade c neg PCR 
@@ -14,6 +15,8 @@
 	- [ ] upload results to sample tracker
 - [ ] PCR Clade C reagents check (3 negatives)
 	- [ ] annotate upload to lab notebook
+- [ ] continue figuring out unity 
+	- [ ] connect to VS code 
 
 # 12/14/2026 
 - send SGW meeting notes 
