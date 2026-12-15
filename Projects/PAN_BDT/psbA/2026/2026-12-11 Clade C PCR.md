@@ -1,5 +1,7 @@
 redo of [2026-11-10 Clade C PCR](Projects/PAN_BDT/psbA/2026/2026-11-10%20Clade%20C%20PCR.md)
 
+DNA in Negative (different banding pattern from [2026-11-05 Clade C PCR](2026-11-05%20Clade%20C%20PCR.md) )
+
 | PCR_tube | Colony | Tubelabel_species           | Health_Status | Raw_ng_ul |
 | -------- | ------ | --------------------------- | ------------- | --------- |
 | 1        | 1_26   | 072024_PAN_BDT_T1_588_CNAT  | Healthy       | 21        |

@@ -2,7 +2,7 @@
 # 12/15/2026 
 - clade c gel & neg gel from last week 
 - clade c neg PCR 
-- continue working on BLAST Code
+- continue trying to figure out UNITY
 ## To do 
 - [ ] Meeting with Sarah 
 	- [ ] merge updated notes 
@@ -20,18 +20,13 @@
 - Figure out unity & work on BLAST code 
 - organize new seqs 
 ## To do 
-- [ ] send Sarah meeting prep notes 
-	- [ ] merge old notes 
-- [ ] figure out UNITY 
+- [x] send Sarah meeting prep notes 
+	- [x] merge old notes 
+- [x] figure out UNITY 
 	- [x] get SSH to work
 	- [ ] connect to VS code 
-	- [ ] 
-- [ ] begin working on BLAST code 
-- [ ] organize new sequences 
-	- [ ] Blast November seq
-	- [ ] update seq metadata tracker with 12/10 samples scores 
-	- [ ] begin cleaning 12/10 seqs 
-
+- [x] finish organizing old seq 
+	- [x] Blast November seq
 # 12/11/2026
 - clade C pcr 
 - clade C gels 
