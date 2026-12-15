@@ -1,2 +1,36 @@
-.obsidian
-.DS_Store
+#obsidian 
+.obsidian/app.json
+.obsidian/appearance.json
+.obsidian/core-plugins.json
+.obsidian/workspace.json
+.obsidian/plugins/obsidian-link-converter/styles.css
+.obsidian/community-plugins.json
+.obsidian/plugins/obsidian-link-converter/data.json
+.obsidian/plugins/obsidian-link-converter/main.js
+.obsidian/plugins/obsidian-link-converter/manifest.json
+.obsidian/
+
+# Windows thumbnail cache files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+
+# Dump file
+*.stackdump
+
+# Folder config file
+[Dd]esktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Windows Installer files
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Windows shortcuts
+*.lnk
