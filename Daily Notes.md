@@ -5,9 +5,9 @@ software management
 - clade c neg PCR 
 - continue trying to figure out UNITY
 ## To do 
-- [ ] Meeting with Sarah 
-	- [ ] merge updated notes 
-	- [ ] update priorities 
+- [x] Meeting with Sarah 
+	- [x] merge updated notes 
+	- [x] update priorities 
 - [ ] Run negatives of 12/10 & 12/11 PCR 
 	- [ ] annotate upload to lab notebook
 - [ ] Rerun clade C 12/10 pcr gel 
