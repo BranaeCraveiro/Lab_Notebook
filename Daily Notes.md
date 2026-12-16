@@ -1,5 +1,17 @@
-getting start 
-software management 
+
+# 12/16/2026 
+- connect Unity to R, Jupyter, & Github
+- add gels from yesterday to lab notebook 
+## To do 
+- [ ] Continue set up Unity 
+	- [x] read getting started documentation 
+	- [ ] read software management documentation 
+	- [ ] connect to Jupyter 
+	- [ ] connect to R 
+	- [ ] connect to Github
+- [ ] organize gels in lab notebook 
+	- [ ] upload neg gel & notes to lab notebook 
+	- [ ] annotate & upload 12/10 gel to lab notebook 
 # 12/15/2026 
 - clade c gel & neg gel from last week 
 - clade c neg PCR 
@@ -8,15 +20,13 @@ software management
 - [x] Meeting with Sarah 
 	- [x] merge updated notes 
 	- [x] update priorities 
-- [ ] Run negatives of 12/10 & 12/11 PCR 
+- [x] Run negatives of 12/10 & 12/11 PCR 
 	- [ ] annotate upload to lab notebook
-- [ ] Rerun clade C 12/10 pcr gel 
+- [x] Rerun clade C 12/10 pcr gel 
 	- [ ] annotate upload to lab notebook
 	- [ ] upload results to sample tracker
-- [ ] PCR Clade C reagents check (3 negatives)
-	- [ ] annotate upload to lab notebook
-- [ ] continue figuring out unity 
-	- [ ] connect to VS code 
+- [x] continue figuring out unity 
+	- [x] connect to VS code 
 
 # 12/14/2026 
 - send SGW meeting notes 
