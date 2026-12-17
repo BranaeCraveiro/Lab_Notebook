@@ -46,8 +46,10 @@ Notes: no contamination in [2026-12-10 Clade C PCR](2026-12-10%20Clade%20C%20PCR
 	- just ran out of my old primer aliquot so I will be using new primers
 
 # 12/14/2026 Negative Check 
-
-
+![](2026%20Gel%20Images/2026_12_14_Gel_Negs.png)
+Note: DNA in negative in both 12/10 & 12/11 PCR 
+- will try triple negative PCR with reagents 
+- Sarah also said that as long as my target band is stronger than my I can still send those samples out for sequencing
 # Protocol
 ## I. PCR 
 ### PCR Preparation 

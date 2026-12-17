@@ -5,10 +5,11 @@
 ## To do 
 - [ ] Continue set up Unity 
 	- [x] read getting started documentation 
-	- [ ] read software management documentation 
-	- [ ] connect to Jupyter 
-	- [ ] connect to R 
-	- [ ] connect to Github
+	- [x] read software management documentation 
+	- [x] connect to Jupyter 
+	- [x] connect to R 
+	- [x] connect to Github
+		- [x] read github ssh documentation 
 - [ ] organize gels in lab notebook 
 	- [ ] upload neg gel & notes to lab notebook 
 	- [ ] annotate & upload 12/10 gel to lab notebook 

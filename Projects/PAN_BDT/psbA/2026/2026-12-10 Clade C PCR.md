@@ -38,10 +38,15 @@ DNA in Negative (different banding pattern from [2026-11-05 Clade C PCR](2026-11
 | 32       | -      | Negative                    | -             | -         |
 Note: Anthony was chatting to me while loading dna into samples 1-16 so if anything looks weird maybe I did something wrong maybe that is why 
 
-# 12/11/2026 gel image 
+# 12/14/2026 gel image 
+Tithi ran a gel on 12/11 but I think she took too long to load it- I couldn't get much definition out of the bands so I decided to rerun it 
+![](2026%20Gel%20Images/2026_12_14_Gel.png)
 
-
-
+# 12/14/2026 gel negative check 
+![](2026%20Gel%20Images/2026_12_14_Gel_Negs.png)
+Note: DNA in negative in both 12/10 & 12/11 PCR 
+- will try triple negative PCR with reagents 
+- Sarah also said that as long as my target band is stronger than my I can still send those samples out for sequencing
 # Protocol
 ## I. PCR 
 ### PCR Preparation 
