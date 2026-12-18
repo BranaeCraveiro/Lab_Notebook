@@ -3,16 +3,16 @@
 - connect Unity to R, Jupyter, & Github
 - add gels from yesterday to lab notebook 
 ## To do 
-- [ ] Continue set up Unity 
+- [x] Continue set up Unity 
 	- [x] read getting started documentation 
 	- [x] read software management documentation 
 	- [x] connect to Jupyter 
 	- [x] connect to R 
 	- [x] connect to Github
 		- [x] read github ssh documentation 
-- [ ] organize gels in lab notebook 
-	- [ ] upload neg gel & notes to lab notebook 
-	- [ ] annotate & upload 12/10 gel to lab notebook 
+- [x] organize gels in lab notebook 
+	- [x] upload neg gel & notes to lab notebook 
+	- [x] annotate & upload 12/10 gel to lab notebook 
 # 12/15/2026 
 - clade c gel & neg gel from last week 
 - clade c neg PCR 
