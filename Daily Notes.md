@@ -1,3 +1,15 @@
+# 12/18/2026 
+- send Ria sample list 
+- create BLAST script 
+- create R script to pull top Blast result only 
+
+## To do
+- [ ] set Ria up for Monday 
+	- [x] create sample list 
+	- [x] highlight sample box on freezer inventory 
+	- [x] set up meeting with her on Monday 
+	- [ ] create agenda on key points want to hit on Monday meeting
+- [ ] 
 
 # 12/16/2026 
 - connect Unity to R, Jupyter, & Github
